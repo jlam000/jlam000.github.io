@@ -14,6 +14,7 @@
   <header class="site-header">
     <a class="brand" href="#top">Joe Lam</a>
     <nav>
+      <a href="#research">Research</a>
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#log">Studio log</a>
@@ -29,6 +30,45 @@
         Sustainability data is everywhere, but hard to feel. I'm changing that,
         one piece at a time.
       </p>
+    </section>
+
+    <section id="research" class="section">
+      <h2>Working papers</h2>
+
+      <article class="paper">
+        <div class="series-head">
+          <h3>Funding-Rate Dispersion and Basis Dynamics Across Centralised and On-Chain Perpetual Futures: Evidence from Solana</h3>
+          <span class="tag">SSRN Working Paper · Dec 2026</span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14).
+          Shows that the Drift–CEX funding spread mean-reverts with a 7.4-hour half-life
+          around a +6.77% p.a. premium, while 4.93% p.a. CEX dispersion decays too
+          rapidly to clear two-leg taker fees.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/solana-perp-funding-econometrics/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-perp-funding-econometrics" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
+
+      <article class="paper">
+        <div class="series-head">
+          <h3>Do Prediction Markets Price Digital Options Efficiently? Evidence from Polymarket, Deribit, and CME Fed Funds Futures</h3>
+          <span class="tag">SSRN Working Paper · Dec 2026</span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14).
+          Breeden-Litzenberger skew adjustment halves crypto digital pricing error
+          (0.575% MAE), exposes a +0.49% / -0.52% favourite-longshot bias
+          (p &lt; 0.0001), and documents r = 0.9403 daily calibration between
+          Polymarket Jan 2027 FOMC odds and CME Fed Funds (ZQ) futures.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/polymarket-digital-options/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/polymarket-digital-options" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
     </section>
 
     <section id="work" class="section">
@@ -66,6 +106,10 @@
     <section id="log" class="section">
       <h2>Studio log</h2>
       <ol class="log">
+        <li>
+          <time datetime="2026-12-20">20 Dec 2026</time>
+          <p>Published two quantitative derivatives working-paper replication packages (<a href="#research">Solana perps &amp; Polymarket digital options</a>) with automated daily data archiving.</p>
+        </li>
         <li>
           <time datetime="2026-09-26">26 Sep 2026</time>
           <p>First dataset downloaded: CO₂ emissions per person, from Our World in Data.</p>
