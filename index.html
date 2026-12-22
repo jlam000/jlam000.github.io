@@ -38,6 +38,25 @@
 
       <article class="paper">
         <div class="series-head">
+          <h3>Decentralized Perpetual Market-Making: Oracle Pools (Jupiter JLP), CLOB Vaults (Hyperliquid HLP), and Cross-Venue Orderbook Execution</h3>
+          <span class="tag">Working Paper · Dec 2026</span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14, G23).
+          Across 151 weekly observations (2024–2026; $531M–$2.6B TVL), Jupiter JLP behaves as a 0.52-beta
+          crypto basket (R² = 0.768) whose fee APY surges +3.29 pp per 1% |ΔSOL| (t = +9.06), yet spot-hedged
+          capture compressed from +33.55% (2024) to +1.74% (2026, retaining only 13% of fees). By contrast,
+          Hyperliquid's delta-neutral HLP CLOB vault earned +$141.89M cumulative PnL, matches Binance across
+          2,879 hours (r = 0.999+, 1.1–2.5h basis half-lives), and quotes 0.33 bps mean touch spreads vs. 1.13–1.16 bps on CEXs.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/defi-perp-dex-market-making/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/defi-perp-dex-market-making" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
+
+      <article class="paper">
+        <div class="series-head">
           <h3>Cross-Market Crypto Factor Allocation and Tail-Risk Budgeting: Combining Variance Risk Premia, Staking-Adjusted Perpetual Basis, Crowding-Scaled Trend, and Tokenized RWA Carry</h3>
           <span class="tag">Capstone Paper · Dec 2026</span>
         </div>
@@ -46,8 +65,8 @@
           Across 2,000 causal out-of-sample days (July 2021–December 2026), integrating regime-filtered BTC/ETH
           Variance Risk Premia, JitoSOL staking-adjusted perpetual basis, crowding-gated trend, and a zero-backfill
           Solana RWA cash-management waterfall (USDY, ONYC, Kamino USDC) achieves 6.91% net CAGR at 3.10% volatility,
-          lifting Excess Sharpe over 3M U.S. T-Bills from 0.282 (BTC) to 1.011 net (1.250 gross), cutting maximum
-          drawdown from -76.63% to -3.36%, and delivering +7.50% net CAGR during the -42.24% 2026 crypto drawdown.
+          lifting Excess Sharpe over 3M U.S. T-Bills from 0.282 (BTC) to 1.011 net (1.250 gross; block-bootstrap p = 0.0198 vs. static;
+          Diebold–Mariano tail t = -11.77 vs. BTC), cutting maximum drawdown to -3.36%, and delivering +7.50% net CAGR during the 2026 drawdown.
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/crypto-cross-market-alpha-risk/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
@@ -113,18 +132,18 @@
 
       <article class="paper">
         <div class="series-head">
-          <h3>24/7 Tokenized Equities on Solana (xStocks) vs. Nasdaq/NYSE</h3>
-          <span class="tag">Live Hourly Collector · Dec 2026</span>
+          <h3>24/7 Equity Price Discovery on Solana (xStocks) vs. Nasdaq/NYSE Across Market-Closure Regimes</h3>
+          <span class="tag">Live Working Paper · Dec 2026</span>
         </div>
         <p>
-          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong.
-          Automated GitHub Actions hourly data pipeline archiving 13 liquid Solana xStocks pools on
-          Raydium and Orca (SPYx, QQQx, TSLAx, NVDAx, AAPLx, METAX, MSFTx, AMZNx, GOOGLx, COINx,
-          MSTRx, CRCLx, HOODx) together with exact CLMM pool fee tiers (1–100 bps via Raydium v3 / Orca v2 APIs)
-          and fee-net arbitrage spreads (<code>basis_net_of_fee_bps</code>) against Yahoo Finance regular and
-          extended-hours equity reference quotes.
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G14, G15).
+          Automated hourly pipeline across 13 liquid Raydium and Orca xStocks pools with exact CLMM pool fee tiers
+          (1–100 bps) against Yahoo regular/extended equity quotes. Off-hours pool volume drops ~5x while mean
+          absolute basis more than doubles (38.67 → 79.70 bps overnight, 80.8% clearing LP fees), while high-fee
+          HOODx (100 bps) stays inside the zero-arbitrage band (-61.17 bps net). Updating live through Christmas Dec 24–27.
         </p>
         <p class="links">
+          <a href="https://github.com/jlam000/solana-tokenized-equities/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
           <a href="https://github.com/jlam000/solana-tokenized-equities" target="_blank" rel="noopener">Code &amp; Live Data</a>
         </p>
       </article>
@@ -270,6 +289,10 @@
     <section id="log" class="section">
       <h2>Research log</h2>
       <ol class="log">
+        <li>
+          <time datetime="2026-12-22">22 Dec 2026</time>
+          <p>Published Paper #12 (<a href="#research">Decentralized Perp Market-Making: Jupiter JLP vs. Hyperliquid HLP &amp; 4-Venue L2</a>), added stationary block bootstrap &amp; 10-spec parameter sensitivity tests to Paper #11, expanded Paper #2 to all 55 settled Dec 19–21 contracts, and compiled the Paper #8 xStocks econometric pipeline ahead of Dec 24–27 Christmas closure.</p>
+        </li>
         <li>
           <time datetime="2026-12-22">22 Dec 2026</time>
           <p>Published Capstone Paper #11 (<a href="#research">Cross-Market Crypto Factor Allocation &amp; Tail-Risk Budgeting</a>), upgraded the 24/7 <a href="https://github.com/jlam000/solana-tokenized-equities" target="_blank" rel="noopener">xStocks</a> hourly collector with Raydium/Orca CLMM LP fee tiers, and verified standalone arXiv <code>.tar.gz</code> bundles for Papers #2, #3, #7, #9, #10, and #11.</p>
