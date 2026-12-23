@@ -27,19 +27,52 @@
       <p class="eyebrow">Independent Researcher · Hong Kong · FICC &amp; Crypto Derivatives</p>
       <h1>Cross-market derivatives, on-chain rates, and empirical microstructure.</h1>
       <p class="lead">
-        Twelve open working-paper and live-collector replication archives covering decentralized perpetual
-        market-making, options variance risk premia, staking-adjusted Covered Interest Parity, tokenized RWAs,
-        algorithmic credit kinks, perpetual tail-risk margining, and prediction market efficiency.
+        Thirteen open working-paper and live-collector replication archives covering Spot Crypto ETF
+        closing-auction microstructure, decentralized perpetual market-making, options variance risk premia,
+        staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic credit kinks, perpetual
+        tail-risk margining, and prediction market efficiency.
       </p>
     </section>
 
     <section id="research" class="section">
-      <h2>Working papers</h2>
+      <div class="section-head">
+        <h2>Working papers</h2>
+        <span id="paper-count" class="count-pill">Showing 13 of 13 archives</span>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="Filter working papers by research stream">
+        <button class="filter-pill active" data-filter="all" type="button">All (13)</button>
+        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (7)</button>
+        <button class="filter-pill" data-filter="etfs" type="button">ETFs, Equities &amp; Prediction Markets (3)</button>
+        <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (3)</button>
+        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (5)</button>
+        <button class="filter-pill" data-filter="options" type="button">Options &amp; Portfolio (2)</button>
+      </div>
 
-      <article class="paper">
+      <article class="paper" data-topic="etfs" data-flagship="true">
+        <div class="series-head">
+          <h3>Wall Street Hours in a 24/7 Market: Spot Crypto ETFs, Closing-Auction Clustering, and Weekend Price Discovery</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G14, G15).
+          Across 39,267 hourly Binance BTC spot bars, 12,401 daily ETF/benchmark rows (IBIT, FBTC, GBTC, BITO, ETHA, ETHE, BTC=F, ^GSPC, ^VIX),
+          6,176 synchronized 15-minute bars, and 2,095 daily Deribit DVOL observations through Dec 2026, U.S. equity cash hours (20.8% of the week)
+          now generate 34.35% of 24/7 BTC volume (up from 31.86% pre-ETF) and 39.70% of return variance at $132.6M/hr (2.55x weekend liquidity).
+          IBIT trades $445.94M/15m at the 09:30 ET open and surges 2.32x to $117.73M/15m in the 15:45 ET AP close auction, dark-window BTC moves pass
+          into IBIT gaps one-for-one (β = 1.062, t = 32.20, R² = 0.820) while 22.3% of lagged cash basis reverts at next open (t = -2.36), dividend-reinvested
+          BITO trails BTC spot by -5.46 pp/yr vs. IBIT (-0.81 pp/yr, 58.0% 2026 share), and Deribit DVOL fell from 69.93 to 49.30 with weekend ramps reverting on Mondays (-0.293 pts).
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/spot-crypto-etf-microstructure/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/spot-crypto-etf-microstructure/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/spot-crypto-etf-microstructure" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
+
+      <article class="paper" data-topic="perps" data-flagship="true">
         <div class="series-head">
           <h3>Decentralized Perpetual Market-Making: Oracle Pools (Jupiter JLP), CLOB Vaults (Hyperliquid HLP), and Cross-Venue Orderbook Execution</h3>
-          <span class="tag">Working Paper · Dec 2026</span>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14, G23).
@@ -51,14 +84,15 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/defi-perp-dex-market-making/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/defi-perp-dex-market-making/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/defi-perp-dex-market-making" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="options" data-flagship="true">
         <div class="series-head">
           <h3>Cross-Market Crypto Factor Allocation and Tail-Risk Budgeting: Combining Variance Risk Premia, Staking-Adjusted Perpetual Basis, Crowding-Scaled Trend, and Tokenized RWA Carry</h3>
-          <span class="tag">Capstone Paper · Dec 2026</span>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Capstone Paper · Dec 2026</span></span>
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G11, G12, G13, G23).
@@ -70,14 +104,15 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/crypto-cross-market-alpha-risk/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/crypto-cross-market-alpha-risk/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/crypto-cross-market-alpha-risk" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="solana" data-flagship="true">
         <div class="series-head">
           <h3>Institutional Real-World Assets (RWAs) and Yieldcoins on Solana: Treasury Pass-Through, Collateral Looping, and Secondary Liquidity Premia</h3>
-          <span class="tag">Working Paper · Dec 2026</span>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G21, G23, E43).
@@ -88,14 +123,15 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-rwa-yieldcoins/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-rwa-yieldcoins/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-rwa-yieldcoins" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="options" data-flagship="true">
         <div class="series-head">
           <h3>Variance Risk Premia, Volatility Skew, and Perp Cascade Dynamics: Evidence from Multi-Exchange Crypto Options</h3>
-          <span class="tag">Working Paper · Dec 2026</span>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14).
@@ -106,11 +142,12 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/crypto-volatility-skew-vrp/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/crypto-volatility-skew-vrp/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/crypto-volatility-skew-vrp" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="solana">
         <div class="series-head">
           <h3>On-Chain Banking Without Central Banks: Credit Utilization Kinks, Competition, and Multi-Issuer Stablecoin Transmission on Solana</h3>
           <span class="tag">Working Paper · Dec 2026</span>
@@ -126,11 +163,12 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-credit-stablecoins/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-credit-stablecoins/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-credit-stablecoins" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="etfs">
         <div class="series-head">
           <h3>24/7 Equity Price Discovery on Solana (xStocks) vs. Nasdaq/NYSE Across Market-Closure Regimes</h3>
           <span class="tag">Live Working Paper · Dec 2026</span>
@@ -144,11 +182,12 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-tokenized-equities/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-tokenized-equities/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-tokenized-equities" target="_blank" rel="noopener">Code &amp; Live Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="perps">
         <div class="series-head">
           <h3>Leverage Crowding, Deleveraging Cascades, and Tail-Risk Margining in Cryptocurrency Perpetual Futures</h3>
           <span class="tag">Working Paper · Dec 2026</span>
@@ -162,11 +201,12 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/perp-tail-risk-engine/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/perp-tail-risk-engine/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/perp-tail-risk-engine" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="solana">
         <div class="series-head">
           <h3>Who Captures the On-Chain Rent? Fat Protocols vs. Thin Apps Across $3.4 Trillion in Solana Execution-Stack Flows</h3>
           <span class="tag">Working Paper · Dec 2026</span>
@@ -180,11 +220,12 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-dex-rent-capture/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-dex-rent-capture/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-dex-rent-capture" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="solana">
         <div class="series-head">
           <h3>Validator Consolidation, MEV Rents, and Protocol Cost Shocks: Econometric Evidence from 608,157 Solana Epoch-Validator Observations</h3>
           <span class="tag">Working Paper · Dec 2026</span>
@@ -192,19 +233,20 @@
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G23, L11, L86).
           Documents a 64.9% validator set contraction (1,949 → 685) across 559 epochs
-          (2024–2026) as MEV fell >98%, 2.88x exit odds for loss-making active voters, and a
+          (2024–2026) as MEV fell &gt;98%, 2.88x exit odds for loss-making active voters, and a
           -32.54 pp drop (t = -16.74) in small-validator losses upon Alpenglow's 0.80 SOL VAT shock.
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-validator-economics/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-validator-economics/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-validator-economics" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="solana" data-flagship="true">
         <div class="series-head">
           <h3>Staking-Adjusted Covered Interest Parity on Solana: Validator Yields, Perpetual Carry, and Dated Futures Basis</h3>
-          <span class="tag">SSRN Working Paper · Dec 2026</span>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">SSRN Working Paper · Dec 2026</span></span>
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G15).
@@ -214,11 +256,12 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-staking-cip/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-staking-cip/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-staking-cip" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="perps">
         <div class="series-head">
           <h3>Funding-Rate Dispersion and Basis Dynamics Across Centralised and On-Chain Perpetual Futures: Evidence from Solana</h3>
           <span class="tag">SSRN Working Paper · Dec 2026</span>
@@ -231,14 +274,15 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-perp-funding-econometrics/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-perp-funding-econometrics/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/solana-perp-funding-econometrics" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="etfs" data-flagship="true">
         <div class="series-head">
           <h3>Do Prediction Markets Price Digital Options Efficiently? Evidence from Polymarket, Deribit, and CME Fed Funds Futures</h3>
-          <span class="tag">SSRN Working Paper · Dec 2026</span>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">SSRN Working Paper · Dec 2026</span></span>
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14).
@@ -249,6 +293,7 @@
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/polymarket-digital-options/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/polymarket-digital-options/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
           <a href="https://github.com/jlam000/polymarket-digital-options" target="_blank" rel="noopener">Code &amp; Data</a>
         </p>
       </article>
@@ -290,6 +335,10 @@
       <h2>Research log</h2>
       <ol class="log">
         <li>
+          <time datetime="2026-12-23">23 Dec 2026</time>
+          <p>Published Paper #13 (<a href="#research">Wall Street Hours in a 24/7 Market: Spot Crypto ETFs, Closing-Auction Clustering &amp; Weekend Price Discovery</a>), hardened staggered GitHub Actions crons on Paper #2 and Paper #8 ahead of Dec 24–27 Christmas closure, and upgraded the archive index with topic filters and direct arXiv LaTeX bundle links.</p>
+        </li>
+        <li>
           <time datetime="2026-12-22">22 Dec 2026</time>
           <p>Published Paper #12 (<a href="#research">Decentralized Perp Market-Making: Jupiter JLP vs. Hyperliquid HLP &amp; 4-Venue L2</a>), added stationary block bootstrap &amp; 10-spec parameter sensitivity tests to Paper #11, expanded Paper #2 to all 55 settled Dec 19–21 contracts, and compiled the Paper #8 xStocks econometric pipeline ahead of Dec 24–27 Christmas closure.</p>
         </li>
@@ -321,6 +370,31 @@
   <footer class="site-footer">
     <p>© 2026 Dr. Tsz Leung Lam · Independent Researcher, Hong Kong · <a href="https://github.com/jlam000" target="_blank" rel="noopener">github.com/jlam000</a></p>
   </footer>
+
+  <script>
+    (function () {
+      var pills = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('#research .paper');
+      var counter = document.getElementById('paper-count');
+      pills.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-filter');
+          pills.forEach(function (b) { b.classList.toggle('active', b === btn); });
+          var shown = 0;
+          cards.forEach(function (card) {
+            var match = f === 'all'
+              || (f === 'flagship' && card.getAttribute('data-flagship') === 'true')
+              || card.getAttribute('data-topic') === f;
+            card.hidden = !match;
+            if (match) shown += 1;
+          });
+          if (counter) {
+            counter.textContent = 'Showing ' + shown + ' of ' + cards.length + ' archives';
+          }
+        });
+      });
+    })();
+  </script>
 
 </body>
 </html>
