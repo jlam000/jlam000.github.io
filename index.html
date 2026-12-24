@@ -27,9 +27,10 @@
       <p class="eyebrow">Independent Researcher · Hong Kong · FICC &amp; Crypto Derivatives</p>
       <h1>Cross-market derivatives, on-chain rates, and empirical microstructure.</h1>
       <p class="lead">
-        Fifteen open working-paper and live-collector replication archives covering cross-chain Eurodollar
-        stablecoin basis and bridge arbitrage, Solana concentrated-liquidity short-gamma LVR, Spot Crypto ETF
-        closing-auction microstructure, decentralized perpetual market-making, options variance risk premia,
+        Seventeen open working-paper and live-collector replication archives covering Solana multi-LST
+        microstructure and flash de-peg arbitrage, basis-backed synthetic dollars (Ethena USDe/sUSDe),
+        cross-chain Eurodollar stablecoin basis, Solana concentrated-liquidity short-gamma LVR, Spot Crypto ETF
+        closing-auction &amp; options microstructure, decentralized perpetual market-making, options variance risk premia,
         staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic credit kinks, perpetual
         tail-risk margining, and prediction market efficiency.
       </p>
@@ -38,16 +39,61 @@
     <section id="research" class="section">
       <div class="section-head">
         <h2>Working papers</h2>
-        <span id="paper-count" class="count-pill">Showing 15 of 15 archives</span>
+        <span id="paper-count" class="count-pill">Showing 17 of 17 archives</span>
       </div>
       <div class="filter-bar" role="tablist" aria-label="Filter working papers by research stream">
-        <button class="filter-pill active" data-filter="all" type="button">All (15)</button>
-        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (9)</button>
+        <button class="filter-pill active" data-filter="all" type="button">All (17)</button>
+        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (11)</button>
         <button class="filter-pill" data-filter="etfs" type="button">ETFs, Equities &amp; Prediction Markets (3)</button>
-        <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (3)</button>
-        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (7)</button>
+        <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (4)</button>
+        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (8)</button>
         <button class="filter-pill" data-filter="options" type="button">Options &amp; Portfolio (2)</button>
       </div>
+
+      <article class="paper" data-topic="solana" data-flagship="true">
+        <div class="series-head">
+          <h3>Multi-LST Market Microstructure on Solana: Captive Distribution Premia, Cross-DEX Law of One Price, Flash De-Peg Arbitrage, and Sanctum Infinity (INF) Routing</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G14, G23, L11).
+          Across 5,204 daily 9-LST pool-days (HHI = 2,135), 19,325 hourly Binance BNSOL/SOL bars (13.08M SOL volume),
+          20,986 synchronous hourly Solana DEX bars (7 Orca/Raydium/Meteora pools), and 813 realized days: CEX-integrated
+          LSTs (BNSOL, bbSOL) pay -73.7 bps/yr lower APY (t = -29.32, R² = 0.751) yet BNSOL captures 27.8% share ($3.09B peak),
+          while two-way FE confirms positive flow elasticity (+0.239%/wk, t = +2.20). On Oct 10, 2025, BNSOL/SOL crashed
+          -8,804 bps to 0.1286 SOL (277k SOL 7h volume); atomic DEX routing enforces Cross-DEX Law of One Price (99.83% mSOL /
+          98.73% JitoSOL within 5 bps); Sanctum INF compounds +22.27% SOL (9.45% CAGR, +191.3 bps/yr over BNSOL); and causal
+          hourly BNSOL flash-depeg arb earns +38.38% net SOL alpha (+6.38% Ex-Oct 10, 92.3% hit rate) while hysteresis
+          rotation (6.57%) crushes naive daily churn (4.02%).
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/solana-multi-lst-microstructure/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-multi-lst-microstructure/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/solana-multi-lst-microstructure" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
+
+      <article class="paper" data-topic="perps" data-flagship="true">
+        <div class="series-head">
+          <h3>The Synthetic Dollar Peg: Perpetual Funding Carry, Endogenous Supply Compression, Collateral-Loop Unwinds, and Flash De-Peg Contagion in Basis-Backed Stablecoins (Ethena USDe / sUSDe)</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: E42, G12, G13, G14, G23).
+          Across 1,043 full-cycle days ($14.82B peak Oct 4, 2025 → $5.01B), 10,077 8h funding settlements, $826.6M Ethena
+          fees ($58.6M revenue), 910 days of Aave v3 sUSDe collateral (peak $1.88B), and 11,305 hourly Binance USDEUSDT bars
+          ($15.74B volume): lagged blended funding plus the Treasury floor explain R² = 0.806 of sUSDe APY (100% non-negative
+          across 126 negative-funding days, mean +3.93%); bi-directional Granger feedback links perp funding and USDe minting
+          (F = 24.84 / 11.05, p &lt; 10⁻¹⁰); Oct 10 triggered a -3,500 bps flash crash to $0.6500 ($1.98B 7h volume, 1.07h re-peg HL);
+          negative Aave loop carry flipped sUSDe collateral from +10.84%/wk to -2.84%/wk (Welch t = -5.40); and Carry-Gated 3x
+          looping (13.67% full-cycle, 4.49% Post-Oct 10, 0.00% MaxDD) eliminates the naive 5x looping trap (3.96%).
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/synthetic-dollar-basis/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/synthetic-dollar-basis/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/synthetic-dollar-basis" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
 
       <article class="paper" data-topic="solana" data-flagship="true">
         <div class="series-head">
@@ -109,7 +155,8 @@
           +2.75 pp of volume (t = 5.94) and +5.70 pp of variance into U.S. cash hours (2023 placebo p = 0.115).
           Physical trusts (IBIT 2.29x, ETHA 2.24x) cluster in the 15:45 close auction vs. BITO futures placebo (0.66x),
           5m VECM shows IBIT-Binance parity within 5.2 bps (47.4% / 52.6% Hasbrouck IS; IBIT Granger-leads BITO p = 0.007),
-          OOS AP arb earns +10.88 bps net above 50 bps (+0.78 Sharpe), and BITO's -5.46 pp/yr roll drag consolidated share into IBIT (58.0%) and ETHA (90.9%).
+          OOS AP arb earns +10.88 bps net above 50 bps (+0.78 Sharpe), BITO's -5.46 pp/yr roll drag consolidated share into IBIT (58.0%) and ETHA (90.9%),
+          and a Nov 19, 2024 IBIT options launch staggered DiD vs. unoptioned ETH proves OCC options causally compressed BTC 30d realized vol by -10.90 pp (t = -6.08) and DVOL by -5.55 pts (-11.79 pts through 2026, t = -9.91) without shifting the Spot ETF diurnal clock.
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/spot-crypto-etf-microstructure/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
@@ -129,6 +176,7 @@
           basket (R² = 0.768) whose net funding-adjusted realizable hedge fell from +39.21% (1.52 Sharpe, 2024)
           to +0.04% (0.06 Sharpe, 2026). By contrast, zero-beta Hyperliquid HLP (+$141.9M PnL; BTC/ETH/SOL p &gt; 0.24)
           surged +36.52% annualized with a 100.0% win rate (12/12) across Top-15% stress crashes vs. 41.7% for hedged JLP,
+          captured +$41.44M (+9.70% 14d, 29.2% of all-time PnL) and +$174.8M (+45.3%) flight-to-quality TVL during the Oct 10, 2025 cascade (while JLP dropped -8.27% and -$274.4M TVL),
           1h VECM splits discovery ~50/50 across 2,874h, and Hyperliquid books undercut all 3 CEXs at $500k sweeps (8.31 vs. 8.73–11.90 bps).
         </p>
         <p class="links">
@@ -407,7 +455,7 @@
       <ol class="log">
         <li>
           <time datetime="2026-12-24">24 Dec 2026</time>
-          <p>Upgraded Capstone Paper #11 (<a href="#research">Cross-Market Crypto Factor Allocation</a>) to a Six-Pillar architecture incorporating Paper #14 Vol-Gated Solana CLMM/CPMM (+10.54%/yr unspanned alpha, t = +5.20) and Paper #15 4-rail Eurodollar rotation (+1.66%/yr, t = +4.71), lifting 1,016d Excess Sharpe by +0.803 (p = 0.0003) and delivering +7.81% CAGR (-0.95% MaxDD) in the 2026 crash; also published Paper #15 (<a href="#research">The On-Chain Eurodollar Market</a>) and Paper #14 (<a href="#research">Solana CLMM Short-Gamma LVR</a>) and completed Vostro workstation parity.</p>
+          <p>Published Paper #17 (<a href="#research">Solana Multi-LST Market Microstructure</a>: -73.7 bps CEX convenience yield, 99.8% Cross-DEX Law of One Price, Oct 10 -8,804 bps BNSOL crash, Sanctum INF 9.45% realized SOL CAGR) and Paper #16 (<a href="#research">The Synthetic Dollar Peg: Ethena USDe/sUSDe</a>: R²=0.806 T-Bill floor, Oct 10 -3,500 bps flash de-peg, Aave negative-loop unwinds t=-5.40); deepened Paper #13 with the Nov 19, 2024 IBIT Options Launch Staggered DiD (-10.90 pp RV30, -11.79 pts DVOL) and Paper #12 with the Oct 10 Systemic Liquidation Cascade (+$41.4M HLP windfall, +45.3% TVL); upgraded Capstone Paper #11 to Six Pillars (+0.803 ES, p=0.0003); and published Papers #14–#15, expanding the open portfolio to 17 archives.</p>
         </li>
         <li>
           <time datetime="2026-12-23">23 Dec 2026</time>
