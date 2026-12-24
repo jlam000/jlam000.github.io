@@ -27,28 +27,74 @@
       <p class="eyebrow">Independent Researcher · Hong Kong · FICC &amp; Crypto Derivatives</p>
       <h1>Cross-market derivatives, on-chain rates, and empirical microstructure.</h1>
       <p class="lead">
-        Seventeen open working-paper and live-collector replication archives covering Solana multi-LST
-        microstructure and flash de-peg arbitrage, basis-backed synthetic dollars (Ethena USDe/sUSDe),
-        cross-chain Eurodollar stablecoin basis, Solana concentrated-liquidity short-gamma LVR, Spot Crypto ETF
-        closing-auction &amp; options microstructure, decentralized perpetual market-making, options variance risk premia,
-        staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic credit kinks, perpetual
-        tail-risk margining, and prediction market efficiency.
+        Nineteen open working-paper and live-collector replication archives covering on-chain fixed-income
+        term structures (Pendle PT/YT), minute-by-minute cross-margin liquidation contagion (Oct 10, 2025),
+        Solana multi-LST microstructure and flash de-peg arbitrage, basis-backed synthetic dollars
+        (Ethena USDe/sUSDe), cross-chain Eurodollar stablecoin basis, Solana concentrated-liquidity short-gamma
+        LVR, Spot Crypto ETF closing-auction &amp; options microstructure, decentralized perpetual market-making,
+        options variance risk premia, staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic
+        credit kinks, perpetual tail-risk margining, and prediction market efficiency.
       </p>
     </section>
 
     <section id="research" class="section">
       <div class="section-head">
         <h2>Working papers</h2>
-        <span id="paper-count" class="count-pill">Showing 17 of 17 archives</span>
+        <span id="paper-count" class="count-pill">Showing 19 of 19 archives</span>
       </div>
       <div class="filter-bar" role="tablist" aria-label="Filter working papers by research stream">
-        <button class="filter-pill active" data-filter="all" type="button">All (17)</button>
-        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (11)</button>
+        <button class="filter-pill active" data-filter="all" type="button">All (19)</button>
+        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (13)</button>
         <button class="filter-pill" data-filter="etfs" type="button">ETFs, Equities &amp; Prediction Markets (3)</button>
-        <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (4)</button>
-        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (8)</button>
+        <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (5)</button>
+        <button class="filter-pill" data-filter="solana" type="button">DeFi, On-Chain Rates &amp; RWAs (9)</button>
         <button class="filter-pill" data-filter="options" type="button">Options &amp; Portfolio (2)</button>
       </div>
+
+      <article class="paper" data-topic="solana" data-flagship="true">
+        <div class="series-head">
+          <h3>On-Chain Fixed-Income Term Structure: Implied Yield Curves, Principal-Token (Pendle PT/YT) Pricing, and Carry Risk Premia</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: E43, G12, G13, G23).
+          Across 8,680 daily market-days (51 flagship Pendle v2 pools, 37 matured cohorts, $1.32B aggregate peak TVL, 2023–2026):
+          Fama–Bliss hold-to-maturity tests (N = 5,284) reject the Expectations Hypothesis (β = 0.594, t = -51.70), uncovering a
+          +173.7 bps/yr PT Fixed-Rate Term Premium (t = +13.13, HAC-14; 86.7% PT win rate) that is 7.3x larger in Dollar Cash+Points
+          (+272.0 bps, t = +8.22) than pure-staking wstETH (+37.3 bps), while zero-cash USDe/USR pay 7.28% median pure-points subsidy.
+          Two-way FE confirms inverted Dollar spread slope (-643.6 bps/yr, t = -11.39) and pull-to-par volatility (t = +2.67); BTC funding
+          transmits into sUSDe PT (t = +5.12, Granger p = 0.032) vs. wstETH placebo (p = 0.846); 28x–117x YT buyers lost -19% to -63% cash
+          before sUSDe premia compressed (+752 → -3 bps); and causal t-1 allocation earns 8.45% CAGR (Switcher, 8.87 ES, -0.19% MaxDD) and
+          11.06% CAGR (Top-3 Dollar PT Roll, 11.00 ES) net of 20–25 bps AMM fees vs. 6.34% floating sUSDe and 4.01% 3M T-Bills.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/onchain-fixed-income-pendle/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/onchain-fixed-income-pendle/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/onchain-fixed-income-pendle" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
+
+      <article class="paper" data-topic="perps" data-flagship="true">
+        <div class="series-head">
+          <h3>Anatomy of a Cross-Margin Contagion: Minute-by-Minute Forensics of the October 10, 2025 Crypto Liquidation Cascade</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G01, G12, G14, G23).
+          Across 19,200 synchronous 1-minute orderbook bars (20 series across Binance Spot/Perp, Bybit, OKX), 126 8h funding rows,
+          and 6 DeFi architectures: uncovers a two-wave cascade separated by 23–34 minutes. Wave 1 (21:20 UTC exact) hit BTC (-12.3% to -13.0%),
+          ETH (-14.1% to -15.6%), and Binance SOL Perp (-31.14%, -2,111 bps below spot); Wave 2 (21:43–21:54 UTC) hit Binance unified-margin
+          yield collaterals (BNSOL/USDT -84.2%, 848x vol; wBETH/ETH -81.3%, +24m; BNSOL/SOL -88.0%, +32m; Binance USDe -35.0% to $0.65, +34m).
+          Two-way FE DiD proves +2,034.4 bps (t = +3.37) Wave 2 excess dislocation vs. Binance USDC/FDUSD (-1.5% to -2.0%), while Bybit USDe
+          ($0.9207 @ 21:28) isolates a -3,402 bps localized Binance oracle discount (t = -3.41). wBETH → BNSOL Granger-caused Wave 2 (F(5)=14.04,
+          p = 2.06e-11); Hyperliquid HLP captured +$41.44M &amp; +45.3% TVL and Aave v3 sUSDe (CAPO) had zero forced liquidations while Binance BNSOL lost -33.3% TVL.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/oct10-cross-margin-contagion/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/oct10-cross-margin-contagion/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/oct10-cross-margin-contagion" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
 
       <article class="paper" data-topic="solana" data-flagship="true">
         <div class="series-head">
@@ -408,7 +454,7 @@
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14).
-          Across 385 pooled contract-days (18 events) and 88 settled outcomes, Breeden-Litzenberger skew adjustment cuts digital error to 0.879% MAE (r = 0.9969 vs. call spreads) and beats Polymarket on tail Log-Loss (0.0556 vs. 0.0624, DM t = -2.074, p = 0.0411); event-clustered FLB persists (t = 10.69), 108 live L2 books shrink Dec 23 net arb from 11/93 to 1/93 at $5,000, and 2027 FOMC tracks ZQ (r = 0.9255 Jan, r = 0.8175 Jan+Mar).
+          Across 462 pooled contract-days (19 events, Dec 18–24) and 132 settled outcomes, Breeden-Litzenberger skew adjustment cuts digital error to 0.877% MAE (r = 0.9965 vs. call spreads) and beats Polymarket on tail Log-Loss (0.0568 vs. 0.0636, DM t = -2.840, p = 0.0052); Mincer–Zarnowitz tests prove only Deribit Skew BL passes joint calibration (Wald p = 0.3997) while Polymarket (β = 1.0276, p = 0.0166) and flat N(d2) (p = 0.0400) both reject; event-clustered FLB strengthens (t = 12.61), crossing live bid/ask at &gt;1–2¢ BL edge nets +3.41¢ to +5.17¢ (91.7%–93.3% hit) yet 108 L2 books shrink $5,000 net arb to 1/93; and 2027 FOMC tracks ZQ (r = 0.9255 Jan, r = 0.8175 Jan+Mar).
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/polymarket-digital-options/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
@@ -453,6 +499,10 @@
     <section id="log" class="section">
       <h2>Research log</h2>
       <ol class="log">
+        <li>
+          <time datetime="2026-12-25">25 Dec 2026</time>
+          <p>Published Paper #19 (<a href="#research">On-Chain Fixed-Income Term Structure: Pendle PT/YT</a>: 8,680 market-days across 51 pools, +173.7 bps/yr Fama–Bliss PT term premium t=+13.13, 8.45%–11.06% causal OOS treasury CAGR) and Paper #18 (<a href="#research">Anatomy of a Cross-Margin Contagion: Oct 10, 2025 Forensics</a>: 19,200 1m bars isolating the +23 to +34m delayed Wave 2 Binance spot-oracle spiral vs. Bybit/USDC/Aave CAPO placebos); deepened Paper #8 (<a href="#research">24/7 xStocks</a>: 12,780h VECM, CME ES=F/NQ=F horse-race +13.93 pp dark R², live Christmas Eve early close) and Paper #2 (<a href="#research">Polymarket Digital Options</a>: 462 contract-days, 132 settled contracts with DM Log-Loss p=0.0052 and Mincer–Zarnowitz calibration), expanding the open portfolio to 19 archives.</p>
+        </li>
         <li>
           <time datetime="2026-12-24">24 Dec 2026</time>
           <p>Published Paper #17 (<a href="#research">Solana Multi-LST Market Microstructure</a>: -73.7 bps CEX convenience yield, 99.8% Cross-DEX Law of One Price, Oct 10 -8,804 bps BNSOL crash, Sanctum INF 9.45% realized SOL CAGR) and Paper #16 (<a href="#research">The Synthetic Dollar Peg: Ethena USDe/sUSDe</a>: R²=0.806 T-Bill floor, Oct 10 -3,500 bps flash de-peg, Aave negative-loop unwinds t=-5.40); deepened Paper #13 with the Nov 19, 2024 IBIT Options Launch Staggered DiD (-10.90 pp RV30, -11.79 pts DVOL) and Paper #12 with the Oct 10 Systemic Liquidation Cascade (+$41.4M HLP windfall, +45.3% TVL); upgraded Capstone Paper #11 to Six Pillars (+0.803 ES, p=0.0003); and published Papers #14–#15, expanding the open portfolio to 17 archives.</p>
