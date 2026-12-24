@@ -27,26 +27,52 @@
       <p class="eyebrow">Independent Researcher · Hong Kong · FICC &amp; Crypto Derivatives</p>
       <h1>Cross-market derivatives, on-chain rates, and empirical microstructure.</h1>
       <p class="lead">
-        Fourteen open working-paper and live-collector replication archives covering Solana concentrated-liquidity
-        short-gamma LVR, Spot Crypto ETF closing-auction microstructure, decentralized perpetual market-making,
-        options variance risk premia, staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic
-        credit kinks, perpetual tail-risk margining, and prediction market efficiency.
+        Fifteen open working-paper and live-collector replication archives covering cross-chain Eurodollar
+        stablecoin basis and bridge arbitrage, Solana concentrated-liquidity short-gamma LVR, Spot Crypto ETF
+        closing-auction microstructure, decentralized perpetual market-making, options variance risk premia,
+        staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic credit kinks, perpetual
+        tail-risk margining, and prediction market efficiency.
       </p>
     </section>
 
     <section id="research" class="section">
       <div class="section-head">
         <h2>Working papers</h2>
-        <span id="paper-count" class="count-pill">Showing 14 of 14 archives</span>
+        <span id="paper-count" class="count-pill">Showing 15 of 15 archives</span>
       </div>
       <div class="filter-bar" role="tablist" aria-label="Filter working papers by research stream">
-        <button class="filter-pill active" data-filter="all" type="button">All (14)</button>
-        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (8)</button>
+        <button class="filter-pill active" data-filter="all" type="button">All (15)</button>
+        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (9)</button>
         <button class="filter-pill" data-filter="etfs" type="button">ETFs, Equities &amp; Prediction Markets (3)</button>
         <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (3)</button>
-        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (6)</button>
+        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (7)</button>
         <button class="filter-pill" data-filter="options" type="button">Options &amp; Portfolio (2)</button>
       </div>
+
+      <article class="paper" data-topic="solana" data-flagship="true">
+        <div class="series-head">
+          <h3>The On-Chain Eurodollar Market: Cross-Chain Stablecoin Yield Dispersion, Capital Flow Segmentation, and Multi-Rail Arbitrage Across Ethereum, Solana, Arbitrum, and Base</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: E43, F31, G12, G15, G23).
+          Across $255.16B in 6-rail stablecoins (Ethereum, Tron, BSC, Solana, Base, Arbitrum), 15,053 daily money-market
+          observations (16 blue-chip pools), and 84 live institutional bridge quotes ($10k–$1M), intra-EVM Aave v3 USDC
+          obeys the Law of One Yield (Arbitrum -11.3 bps, 0.31d HL; Base +1.2 bps, 0.54d HL, p ≤ 0.010), whereas Cross-VM
+          Solana Kamino minus Ethereum Aave sustained a +157.5 bps structural Eurodollar premium (t = +4.69, 1.48d HL)
+          before converging from +406.9 bps (2024) to +44.9 bps (+38.1 bps on Jupiter Lend) in 2026. Perpetual funding
+          carry anchors all 4 rails (t = +3.42..+6.56), while Across V3 (1.00 bps, 4–14s, rejects $1M HTTP 400) vs.
+          deBridge DLN (8.25 bps, 30.1d break-even) imposes an 8.2x Cross-VM friction tax. In 1,018-day causal OOS
+          backtests, naive daily chasing loses -191.8 bps/yr vs. T-Bills (2.37% CAGR), while hysteresis-gated 4-rail
+          rotation earns 6.04% (+175.8 bps, +5.86 IR; 5.87% at $1M) and a 2026 6-venue rotator (4.95%, +108.6 bps, +5.89 IR)
+          beats every single static venue.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/cross-chain-dollar-basis/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/cross-chain-dollar-basis/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/cross-chain-dollar-basis" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
 
       <article class="paper" data-topic="solana" data-flagship="true">
         <div class="series-head">
@@ -378,7 +404,7 @@
       <ol class="log">
         <li>
           <time datetime="2026-12-24">24 Dec 2026</time>
-          <p>Published Paper #14 (<a href="#research">Concentrated Liquidity Market-Making as Short Gamma: LVR, Fee-Tier Competition &amp; Dynamic Volatility Fees on Solana DEXs</a>) across 10,137 daily pool-days, 16,992 paired 1h DEX–CEX pool-hours, and 27,144h path-dependent delta-hedged CLMM backtests; completed Vostro research workstation parity and daily radar migration.</p>
+          <p>Published Paper #15 (<a href="#research">The On-Chain Eurodollar Market: Cross-Chain Stablecoin Yield Dispersion, Capital Flow Segmentation &amp; Multi-Rail Arbitrage</a>) across $255.16B in 6-rail stablecoins, 15,053 multi-chain money-market observations, and 84 live Across V3 / deBridge DLN bridge quotes; also published Paper #14 (<a href="#research">Solana CLMM Short-Gamma LVR</a>) and completed Vostro research workstation parity.</p>
         </li>
         <li>
           <time datetime="2026-12-23">23 Dec 2026</time>
