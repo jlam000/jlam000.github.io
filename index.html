@@ -286,9 +286,13 @@
         </div>
         <p>
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14).
-          Shows that the Drift–CEX funding spread mean-reverts with a 7.4-hour half-life
-          around a +6.77% p.a. premium, while 4.93% p.a. CEX dispersion decays too
-          rapidly to clear two-leg taker fees.
+          Shows that the Drift–CEX funding spread mean-reverts with a 7.4h half-life (7.33h
+          across an 847h extended archive through Dec 23; 2.89h OOS tail) around a +6.57%–+6.77%
+          p.a. premium anchored by vAMM inventory skew (+40.45 bps/1k SOL, t = +16.48, R² = 0.745),
+          while 1h granularity resolves basis ↔ funding Granger causality (p = 0.00031). A 1,007-bar
+          carry backtest confirms 10 bps taker fees lose -34.36% CAGR on CEX dispersion vs. +1.31%
+          (+6.57 SR) at 0 bps maker, static Short-Drift earns +6.16% CAGR (+11.40 SR), and 530
+          liquidations exhibit a 2,256 keeper bot HHI (top bot 41.3%) with -2.09% k=+1h aftershocks.
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/solana-perp-funding-econometrics/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
