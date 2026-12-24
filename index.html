@@ -27,29 +27,52 @@
       <p class="eyebrow">Independent Researcher · Hong Kong · FICC &amp; Crypto Derivatives</p>
       <h1>Cross-market derivatives, on-chain rates, and empirical microstructure.</h1>
       <p class="lead">
-        Nineteen open working-paper and live-collector replication archives covering on-chain fixed-income
-        term structures (Pendle PT/YT), minute-by-minute cross-margin liquidation contagion (Oct 10, 2025),
-        Solana multi-LST microstructure and flash de-peg arbitrage, basis-backed synthetic dollars
-        (Ethena USDe/sUSDe), cross-chain Eurodollar stablecoin basis, Solana concentrated-liquidity short-gamma
-        LVR, Spot Crypto ETF closing-auction &amp; options microstructure, decentralized perpetual market-making,
-        options variance risk premia, staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic
-        credit kinks, perpetual tail-risk margining, and prediction market efficiency.
+        Twenty open working-paper and live-collector replication archives covering five-year stablecoin
+        runs and digital-dollar flight-to-safety, on-chain fixed-income term structures (Pendle PT/YT),
+        minute-by-minute cross-margin liquidation contagion (Oct 10, 2025), Solana multi-LST microstructure,
+        basis-backed synthetic dollars (Ethena USDe/sUSDe), cross-chain Eurodollar stablecoin basis,
+        Solana concentrated-liquidity short-gamma LVR, Spot Crypto ETF closing-auction &amp; options
+        microstructure, decentralized perpetual market-making, options variance risk premia,
+        staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic credit kinks, perpetual
+        tail-risk margining, prediction market efficiency, and an 8-pillar institutional portfolio blueprint.
       </p>
     </section>
 
     <section id="research" class="section">
       <div class="section-head">
         <h2>Working papers</h2>
-        <span id="paper-count" class="count-pill">Showing 19 of 19 archives</span>
+        <span id="paper-count" class="count-pill">Showing 20 of 20 archives</span>
       </div>
       <div class="filter-bar" role="tablist" aria-label="Filter working papers by research stream">
-        <button class="filter-pill active" data-filter="all" type="button">All (19)</button>
-        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (13)</button>
+        <button class="filter-pill active" data-filter="all" type="button">All (20)</button>
+        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (14)</button>
         <button class="filter-pill" data-filter="etfs" type="button">ETFs, Equities &amp; Prediction Markets (3)</button>
         <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (5)</button>
-        <button class="filter-pill" data-filter="solana" type="button">DeFi, On-Chain Rates &amp; RWAs (9)</button>
+        <button class="filter-pill" data-filter="solana" type="button">DeFi, On-Chain Rates &amp; RWAs (10)</button>
         <button class="filter-pill" data-filter="options" type="button">Options &amp; Portfolio (2)</button>
       </div>
+
+      <article class="paper" data-topic="solana" data-flagship="true">
+        <div class="series-head">
+          <h3>Stablecoin Runs, Reserve Architecture, and Digital-Dollar Flight-to-Safety: Empirical Evidence Across Five Crises (2022–2026)</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: E42, E51, G01, G21, G23).
+          Across 14,308 daily supply rows and 14,663 USD prices (11 issuers, 2022–2026), 6,847 daily &amp; 686 1h crisis Binance bars:
+          contrasts mechanical flash dislocations (USDe -3,500 bps, 0.33h HL; FDUSD -1,274 bps, 5.22h HL) against banking/attestation freezes
+          (SVB USDC -1,180 bps, 10.10h HL; TUSD -315 bps, 18.07h HL). Two-way FE (N = 12,850) proves an 8.8x Diamond–Dybvig run cliff at ≥100 bps
+          (-7.528%/wk, t = -5.39, p = 7.17e-8) vs. insignificant -0.854%/wk at 25–100 bps; May 2022 (USDT -$10.7B → USDC +$5.6B) and SVB
+          (USDC -$10.8B → USDT +$8.5B) acted as exact mirror images while rival runs add +$0.619B/wk (t = +3.06) to the Big-2 duopoly (92.86% share;
+          USDT zero days ≥50 bps below par across five years); ^VIX drains Yield/CDP stables 3.5x faster (t = -2.60); and reactive stop-loss selling
+          loses -8.36% (210 whipsaws) vs. 5.26% CAGR (+71 bps/yr over T-Bills, -1.19% MaxDD) via contrarian crisis re-peg capture.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/stablecoin-runs-flight-to-safety/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/stablecoin-runs-flight-to-safety/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/stablecoin-runs-flight-to-safety" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
 
       <article class="paper" data-topic="solana" data-flagship="true">
         <div class="series-head">
@@ -244,9 +267,10 @@
           Solana RWA cash waterfall (USDY, ONYC, Kamino USDC) achieves 6.96% net CAGR at 3.07% vol,
           lifting Excess Sharpe over 3M T-Bills from 0.282 (BTC) to 1.035 net (PSR = 0.992, DSR = 0.887; boot p = 0.0195; DM tail t = -11.77),
           yielding +2.75% macro-unspanned alpha vs. S&amp;P500/^VIX/^IRX (t = 2.40), +7.51% net CAGR in 2026 (-1.30% MaxDD), and 0.821 ES under 25% locked margin haircuts.
-          Extended to a Six-Pillar architecture over 1,016 common live days (2024–2026) by incorporating Paper #14 Vol-Gated Solana CLMM/CPMM (+10.54%/yr unspanned alpha, t = +5.20, corr ≤ 0.20)
-          and Paper #15 4-rail Eurodollar treasury rotation (+1.66%/yr, t = +4.71), lifting 1,016d CAGR from 4.50% to 6.62%, cutting vol to 2.53%, raising Excess Sharpe by +0.803 (p = 0.0003),
-          and delivering +7.81% CAGR (1.698 ES, -0.95% sub-1% MaxDD) in the 2026 Bitcoin contraction (1.090 ES under 25% margin haircut).
+          Extended to a Six-Pillar architecture over 1,016 common live days (2024–2026) via Paper #14 Vol-Gated Solana CLMM/CPMM (+10.54%/yr alpha, t = +5.20)
+          and Paper #15 4-rail Eurodollar rotation (+1.66%/yr, t = +4.71; 0.886 ES, p = 0.0003; -0.95% 2026 MaxDD), and capped as an Eight-Pillar Master Blueprint
+          over 765 common days (2024-11–2026-12) incorporating Paper #16 Carry-Gated 3x sUSDe and Paper #19 Pendle PT Fixed-Income Lock-In (+4.21% to +6.53%/yr zero-corr unspanned alpha, t = +6.45 to +10.07),
+          lifting CAGR to 6.66% at 1.64% vol (1.538 ES, -1.51% MaxDD, boot p &lt; 0.0001 vs. BTC -28.57% / -65.75% MaxDD) and retaining 0.740 ES (-1.14% MaxDD) under 25% zero-yield margin haircuts.
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/crypto-cross-market-alpha-risk/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
@@ -501,7 +525,7 @@
       <ol class="log">
         <li>
           <time datetime="2026-12-25">25 Dec 2026</time>
-          <p>Published Paper #19 (<a href="#research">On-Chain Fixed-Income Term Structure: Pendle PT/YT</a>: 8,680 market-days across 51 pools, +173.7 bps/yr Fama–Bliss PT term premium t=+13.13, 8.45%–11.06% causal OOS treasury CAGR) and Paper #18 (<a href="#research">Anatomy of a Cross-Margin Contagion: Oct 10, 2025 Forensics</a>: 19,200 1m bars isolating the +23 to +34m delayed Wave 2 Binance spot-oracle spiral vs. Bybit/USDC/Aave CAPO placebos); deepened Paper #8 (<a href="#research">24/7 xStocks</a>: 12,780h VECM, CME ES=F/NQ=F horse-race +13.93 pp dark R², live Christmas Eve early close) and Paper #2 (<a href="#research">Polymarket Digital Options</a>: 462 contract-days, 132 settled contracts with DM Log-Loss p=0.0052 and Mincer–Zarnowitz calibration), expanding the open portfolio to 19 archives.</p>
+          <p>Reached the 20-paper milestone: published Paper #20 (<a href="#research">Stablecoin Runs &amp; Digital-Dollar Flight-to-Safety, 2022–2026</a>: 14,308 issuer-days across 5 crises, 8.8x Diamond–Dybvig 100 bps run cliff t=-5.39, 92.9% Big-2 consolidation, -8.36% stop-loss whipsaw vs. 5.26% contrarian re-peg CAGR), upgraded Capstone Paper #11 to an 8-Pillar Master Blueprint (+P16 Carry-Gated 3x sUSDe &amp; +P19 Pendle PT: 6.66% CAGR, 1.538 ES, -1.51% MaxDD, boot p&lt;0.0001), published Paper #19 (<a href="#research">Pendle PT/YT Fixed-Income Term Structure</a>: +173.7 bps/yr Fama–Bliss term premium t=+13.13) and Paper #18 (<a href="#research">Oct 10 Minute-by-Minute Cross-Margin Contagion</a>: 19,200 1m bars), and deepened Paper #8 (xStocks) and Paper #2 (Polymarket 132 settled contracts, DM p=0.0052, Mincer–Zarnowitz calibration).</p>
         </li>
         <li>
           <time datetime="2026-12-24">24 Dec 2026</time>
