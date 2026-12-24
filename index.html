@@ -27,26 +27,49 @@
       <p class="eyebrow">Independent Researcher · Hong Kong · FICC &amp; Crypto Derivatives</p>
       <h1>Cross-market derivatives, on-chain rates, and empirical microstructure.</h1>
       <p class="lead">
-        Thirteen open working-paper and live-collector replication archives covering Spot Crypto ETF
-        closing-auction microstructure, decentralized perpetual market-making, options variance risk premia,
-        staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic credit kinks, perpetual
-        tail-risk margining, and prediction market efficiency.
+        Fourteen open working-paper and live-collector replication archives covering Solana concentrated-liquidity
+        short-gamma LVR, Spot Crypto ETF closing-auction microstructure, decentralized perpetual market-making,
+        options variance risk premia, staking-adjusted Covered Interest Parity, tokenized RWAs, algorithmic
+        credit kinks, perpetual tail-risk margining, and prediction market efficiency.
       </p>
     </section>
 
     <section id="research" class="section">
       <div class="section-head">
         <h2>Working papers</h2>
-        <span id="paper-count" class="count-pill">Showing 13 of 13 archives</span>
+        <span id="paper-count" class="count-pill">Showing 14 of 14 archives</span>
       </div>
       <div class="filter-bar" role="tablist" aria-label="Filter working papers by research stream">
-        <button class="filter-pill active" data-filter="all" type="button">All (13)</button>
-        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (7)</button>
+        <button class="filter-pill active" data-filter="all" type="button">All (14)</button>
+        <button class="filter-pill" data-filter="flagship" type="button">Selected Flagships (8)</button>
         <button class="filter-pill" data-filter="etfs" type="button">ETFs, Equities &amp; Prediction Markets (3)</button>
         <button class="filter-pill" data-filter="perps" type="button">Perps &amp; Market Making (3)</button>
-        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (5)</button>
+        <button class="filter-pill" data-filter="solana" type="button">Solana DeFi, CIP &amp; RWAs (6)</button>
         <button class="filter-pill" data-filter="options" type="button">Options &amp; Portfolio (2)</button>
       </div>
+
+      <article class="paper" data-topic="solana" data-flagship="true">
+        <div class="series-head">
+          <h3>Concentrated Liquidity Market-Making as Short Gamma: Loss-Versus-Rebalancing (LVR), Fee-Tier Competition, and Dynamic Volatility Fees on Solana DEXs</h3>
+          <span class="tag-group"><span class="tag-flagship">Flagship</span><span class="tag">Working Paper · Dec 2026</span></span>
+        </div>
+        <p>
+          Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G12, G13, G14, G23).
+          Across 10,137 daily pool-days (16 Solana pools), 61,078 hourly Binance spot bars, 16,992 paired hourly DEX–CEX
+          pool-hours (1–25 bps), and 211 live pools ($739.7M TVL), 4 bps CLMMs (Orca 67.5%, Raydium 66.7%) beat Raydium CPMM
+          25 bps (31.1%) by +36 pp gross (t = +6.93) yet turn negative (-11.9% / -12.7%) against ±20% LVR (κ = 11.46×).
+          Every flagship pool rejects quadratic LVR parity (η = 0.61–1.10, p &lt; 10⁻¹⁵), discontinuous jump LVR earns zero
+          fee compensation (|t| ≤ 1.22), and within-hour FE confirms +0.228 bps/bp arbitrage no-trade bands (t = +19.10;
+          86.1% of SOL-USDC volume clears at 4 bps). In 27,144h path-dependent backtests, always-on delta-hedged SOL CLMM
+          bleeds (-3.69% to -11.21%), whereas Vol-Gated CLMM (+12.82%, +3.08 ES; +6.35% clean-feed OOS), Delta-Hedged
+          Raydium CPMM 25 bps (+15.75%, +5.65 ES, -0.82% MaxDD), and cbBTC CLMM (+7.72%–16.98%, +2.79–4.19 ES) dominate.
+        </p>
+        <p class="links">
+          <a href="https://github.com/jlam000/solana-clmm-lvr/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+          <a href="https://github.com/jlam000/solana-clmm-lvr/raw/main/paper/arxiv/arxiv_submission.tar.gz" target="_blank" rel="noopener">arXiv (.tar.gz)</a>
+          <a href="https://github.com/jlam000/solana-clmm-lvr" target="_blank" rel="noopener">Code &amp; Data</a>
+        </p>
+      </article>
 
       <article class="paper" data-topic="etfs" data-flagship="true">
         <div class="series-head">
@@ -353,6 +376,10 @@
     <section id="log" class="section">
       <h2>Research log</h2>
       <ol class="log">
+        <li>
+          <time datetime="2026-12-24">24 Dec 2026</time>
+          <p>Published Paper #14 (<a href="#research">Concentrated Liquidity Market-Making as Short Gamma: LVR, Fee-Tier Competition &amp; Dynamic Volatility Fees on Solana DEXs</a>) across 10,137 daily pool-days, 16,992 paired 1h DEX–CEX pool-hours, and 27,144h path-dependent delta-hedged CLMM backtests; completed Vostro research workstation parity and daily radar migration.</p>
+        </li>
         <li>
           <time datetime="2026-12-23">23 Dec 2026</time>
           <p>Published Paper #13 (<a href="#research">Wall Street Hours in a 24/7 Market: Spot Crypto ETFs, Closing-Auction Clustering &amp; Weekend Price Discovery</a>), hardened staggered GitHub Actions crons on Paper #2 and Paper #8 ahead of Dec 24–27 Christmas closure, and upgraded the archive index with topic filters and direct arXiv LaTeX bundle links.</p>
