@@ -201,8 +201,13 @@
           Dr. Tsz Leung Lam · Independent Researcher, Hong Kong (JEL: G13, G14, G17, G32).
           Across 12,906 eight-hour funding bars on six major perpetuals (2025–2026), open-interest
           velocity predicts 5-minute liquidation flushes (t = +7.62) and deleveraging cascades
-          (Logit z = +2.69), retail long skew forecasts reversals (t = -2.84), and a
-          Crowding-HAR FHS margin engine halves Kupiec LR (82.83 → 44.17) while covering 82.0% of cascades.
+          (Logit z = +2.69), while retail long skew forecasts reversals (t = -2.84). Extending
+          FHS into a Calibrated Crowding-EVT (POT-GPD) engine (6.21% margin vs. 6.81% static t(5))
+          achieves 1.01% breaches, passes Christoffersen Conditional Coverage (LR_cc = 0.39, p = 0.824)
+          and Acerbi ES adequacy (Z2 = -0.14), and covers 87.25% of cascades; altcoins co-cascade
+          45.45% alongside BTC (13.89x) across 358 cascade shocks (-4.43% return, 1.44% 5m flush);
+          and EVT-Crowding Risk-Gating eliminates all stopouts (0 vs. 45 at 3x) while preserving
+          3.02x more capital than unlevered exposure.
         </p>
         <p class="links">
           <a href="https://github.com/jlam000/perp-tail-risk-engine/blob/main/paper/PAPER.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
